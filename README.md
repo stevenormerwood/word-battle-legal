@@ -1,4 +1,4 @@
-# Word Battle — Legal
+# Word Battle RPG — Legal
 
 Public Privacy Policy and Terms of Use for **Word Battle RPG** (`com.woodworx.wordbattlerpg`).
 
